@@ -1,0 +1,2 @@
+D:/job_app/android/app/.cxx/Debug/2t4qv2w7/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/job_app/android/app/.cxx/Debug/2t4qv2w7/armeabi-v7a/CMakeFiles/rebuild_cache.dir
