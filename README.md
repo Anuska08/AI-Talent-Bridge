@@ -4,9 +4,9 @@ A Flutter-based job application platform that connects students/job seekers with
 
 ---
 
-## 📱 Features
+## Features
 
-### 👨‍🎓 Student / Job Seeker
+### Student / Job Seeker
 - **Build Resume** — Create a professional resume directly in the app using the guided resume builder form.
 - **Discover & Apply for Jobs** — Browse job listings and submit applications seamlessly.
 - **Resume Score** — Get AI-driven scoring and suggestions to improve your resume's effectiveness.
@@ -14,7 +14,7 @@ A Flutter-based job application platform that connects students/job seekers with
 - **Candidate Profile** — Manage and update your profile visible to employers.
 - **Job Matches** — View curated job matches based on your skills and experience.
 
-### 🏢 Employer
+### Employer
 - **Post Jobs** — Create and publish job listings to attract qualified candidates.
 - **Search Candidates** — Find and filter candidates based on skills, roles, and experience.
 - **Manage Applications** — Review and manage incoming applications in one place.
@@ -23,7 +23,7 @@ A Flutter-based job application platform that connects students/job seekers with
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 lib/
@@ -52,7 +52,7 @@ lib/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -81,7 +81,7 @@ lib/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -92,7 +92,7 @@ lib/
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```yaml
 dependencies:
@@ -106,7 +106,7 @@ dev_dependencies:
 
 ---
 
-## 🎨 Theme
+## Theme
 
 The app uses an **indigo primary color** with `adaptivePlatformDensity` for a clean, professional look across all platforms.
 
@@ -115,7 +115,7 @@ The app uses an **indigo primary color** with `adaptivePlatformDensity` for a cl
 
 ---
 
-## 🌍 Platform Support
+## Platform Support
 
 | Platform | Supported |
 |---|---|
@@ -128,13 +128,13 @@ The app uses an **indigo primary color** with `adaptivePlatformDensity` for a cl
 
 ---
 
-## 📄 License
+## License
 
 This project is private and not published to pub.dev.
 
 ---
 
-## 🔗 Resources
+## Resources
 
 - [Flutter Documentation](https://docs.flutter.dev/)
 - [Flutter Cookbook](https://docs.flutter.dev/cookbook)
